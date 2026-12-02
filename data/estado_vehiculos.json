@@ -46,7 +46,7 @@
 "year": "2025"
 },
 "102": {
-"_reservado": true,
+"_reservado": false,
 "brand": "AC",
 "campa": "sin dato",
 "car_km": "43.492",
@@ -64,7 +64,7 @@
 "plate_date": "21/06/2023",
 "price_final": "18.800",
 "provenance": "Campo",
-"updated_at": "2026-11-13T13:03:48.000000Z",
+"updated_at": "2026-12-02T10:21:18.000000Z",
 "vin": "VR7A4DGZSPL038078",
 "year": "2025"
 },
@@ -207,7 +207,7 @@
 "year": "2023"
 },
 "109": {
-"_reservado": true,
+"_reservado": false,
 "brand": "AC",
 "campa": "sin dato",
 "car_km": "13.430",
@@ -225,7 +225,7 @@
 "plate_date": "17/02/2025",
 "price_final": "17.250",
 "provenance": "Campo",
-"updated_at": "2026-11-15T13:04:28.000000Z",
+"updated_at": "2026-12-02T10:21:34.000000Z",
 "vin": "VR7BAHPYXSE014443",
 "year": "2023"
 },
@@ -276,7 +276,7 @@
 "year": "2023"
 },
 "112": {
-"_reservado": true,
+"_reservado": false,
 "brand": "AC",
 "campa": "sin dato",
 "car_km": "29.250",
@@ -294,12 +294,12 @@
 "plate_date": "27/05/2025",
 "price_final": "17.750",
 "provenance": "Campo",
-"updated_at": "2026-11-23T11:06:44.000000Z",
+"updated_at": "2026-12-02T10:30:06.000000Z",
 "vin": "VR7BAHPYXSE045739",
 "year": "2024"
 },
 "113": {
-"_reservado": true,
+"_reservado": false,
 "brand": "AC",
 "campa": "sin dato",
 "car_km": "20.603",
@@ -317,7 +317,7 @@
 "plate_date": "30/01/2026",
 "price_final": "19.200",
 "provenance": "Campo",
-"updated_at": "2026-11-18T23:06:20.000000Z",
+"updated_at": "2026-12-02T10:29:55.000000Z",
 "vin": "VR7CGHPYXTT023630",
 "year": "2024"
 },
@@ -368,7 +368,7 @@
 "year": "2024"
 },
 "116": {
-"_reservado": true,
+"_reservado": false,
 "brand": "AC",
 "campa": "sin dato",
 "car_km": "29.919",
@@ -386,7 +386,7 @@
 "plate_date": "31/08/2023",
 "price_final": "19.850",
 "provenance": "Campo",
-"updated_at": "2026-11-13T00:45:28.000000Z",
+"updated_at": "2026-12-02T10:23:09.000000Z",
 "vin": "VR7NDDGXPP4804827",
 "year": "2024"
 },
@@ -1127,7 +1127,7 @@
 "year": "2024"
 },
 "149": {
-"_reservado": true,
+"_reservado": false,
 "brand": "JE",
 "campa": "sin dato",
 "car_km": "9.358",
@@ -1145,7 +1145,7 @@
 "plate_date": "22/05/2024",
 "price_final": "21.350",
 "provenance": "5",
-"updated_at": "2026-11-17T15:22:29.000000Z",
+"updated_at": "2026-12-02T10:29:33.000000Z",
 "vin": "1C4NJCEA5RPP85321",
 "year": "2024"
 },
@@ -1518,7 +1518,7 @@
 "year": "2024"
 },
 "167": {
-"_reservado": true,
+"_reservado": false,
 "brand": "OV",
 "campa": "sin dato",
 "car_km": "36.023",
@@ -1536,7 +1536,7 @@
 "plate_date": "02/01/2024",
 "price_final": "18.600",
 "provenance": "5",
-"updated_at": "2026-11-20T16:09:52.000000Z",
+"updated_at": "2026-12-02T10:22:58.000000Z",
 "vin": "VXKF3DGXTP1045192",
 "year": "2024"
 },
@@ -1564,7 +1564,7 @@
 "year": "2024"
 },
 "169": {
-"_reservado": true,
+"_reservado": false,
 "brand": "OV",
 "campa": "sin dato",
 "car_km": "25.634",
@@ -1582,12 +1582,12 @@
 "plate_date": "12/01/2026",
 "price_final": "13.350",
 "provenance": "5",
-"updated_at": "2026-11-11T08:41:04.000000Z",
+"updated_at": "2026-12-02T10:29:43.000000Z",
 "vin": "VXKUPHPV4T4028357",
 "year": "2024"
 },
 "170": {
-"_reservado": true,
+"_reservado": false,
 "brand": "OV",
 "campa": "sin dato",
 "car_km": "23.499",
@@ -1605,12 +1605,12 @@
 "plate_date": "12/01/2026",
 "price_final": "13.450",
 "provenance": "5",
-"updated_at": "2026-11-19T16:52:27.000000Z",
+"updated_at": "2026-12-02T10:21:45.000000Z",
 "vin": "VXKUPHPV8T4028359",
 "year": "2024"
 },
 "171": {
-"_reservado": true,
+"_reservado": false,
 "brand": "OV",
 "campa": "sin dato",
 "car_km": "18.338",
@@ -1628,7 +1628,7 @@
 "plate_date": "12/01/2026",
 "price_final": "13.650",
 "provenance": "5",
-"updated_at": "2026-11-14T11:56:30.000000Z",
+"updated_at": "2026-12-02T10:22:10.000000Z",
 "vin": "VXKUPHPV2T4028034",
 "year": "2024"
 },
@@ -1679,7 +1679,7 @@
 "year": "2024"
 },
 "174": {
-"_reservado": true,
+"_reservado": false,
 "brand": "OV",
 "campa": "sin dato",
 "car_km": "26.009",
@@ -1697,12 +1697,12 @@
 "plate_date": "31/05/2024",
 "price_final": "16.000",
 "provenance": "5",
-"updated_at": "2026-11-28T09:30:32.000000Z",
+"updated_at": "2026-12-02T10:23:22.000000Z",
 "vin": "W0VZRHNS4R6018510",
 "year": "2025"
 },
 "175": {
-"_reservado": true,
+"_reservado": false,
 "brand": "OV",
 "campa": "sin dato",
 "car_km": "19.491",
@@ -1720,7 +1720,7 @@
 "plate_date": "29/02/2024",
 "price_final": "19.050",
 "provenance": "5",
-"updated_at": "2026-11-18T10:21:13.000000Z",
+"updated_at": "2026-12-02T10:21:56.000000Z",
 "vin": "W0VZ4DGZXR6004242",
 "year": "2025"
 },
@@ -1840,7 +1840,7 @@
 "year": "2024"
 },
 "181": {
-"_reservado": true,
+"_reservado": false,
 "brand": "AP",
 "campa": "sin dato",
 "car_km": "32.483",
@@ -1858,7 +1858,7 @@
 "plate_date": "27/05/2024",
 "price_final": "16.900",
 "provenance": "5",
-"updated_at": "2026-11-12T00:57:43.000000Z",
+"updated_at": "2026-12-02T10:22:32.000000Z",
 "vin": "VF3MRHPY6RS052368",
 "year": "2024"
 },
@@ -1932,7 +1932,7 @@
 "year": "2024"
 },
 "185": {
-"_reservado": true,
+"_reservado": false,
 "brand": "AP",
 "campa": "sin dato",
 "car_km": "22.384",
@@ -1950,7 +1950,7 @@
 "plate_date": "30/04/2024",
 "price_final": "15.250",
 "provenance": "5",
-"updated_at": "2026-11-24T17:24:45.000000Z",
+"updated_at": "2026-12-02T10:30:16.000000Z",
 "vin": "VR3FRHNS8RY544638",
 "year": "2024"
 },
@@ -2070,7 +2070,7 @@
 "year": "2025"
 },
 "94": {
-"_reservado": true,
+"_reservado": false,
 "brand": "AR",
 "campa": "sin dato",
 "car_km": "21.469",
@@ -2088,12 +2088,12 @@
 "plate_date": "27/02/2024",
 "price_final": "22.950",
 "provenance": "Campo",
-"updated_at": "2026-11-12T10:32:40.000000Z",
+"updated_at": "2026-12-02T10:22:47.000000Z",
 "vin": "ZARPATAW4R3072417",
 "year": "2024"
 },
 "95": {
-"_reservado": true,
+"_reservado": false,
 "brand": "AR",
 "campa": "sin dato",
 "car_km": "21.999",
@@ -2111,12 +2111,12 @@
 "plate_date": "27/02/2024",
 "price_final": "22.900",
 "provenance": "Campo",
-"updated_at": "2026-11-25T15:31:39.000000Z",
+"updated_at": "2026-12-02T10:22:21.000000Z",
 "vin": "ZARPATAWXR3072423",
 "year": "2024"
 },
 "96": {
-"_reservado": true,
+"_reservado": false,
 "brand": "AC",
 "campa": "sin dato",
 "car_km": "44.504",
@@ -2134,12 +2134,12 @@
 "plate_date": "19/06/2024",
 "price_final": "16.750",
 "provenance": "Campo",
-"updated_at": "2026-11-24T16:57:40.000000Z",
+"updated_at": "2026-12-02T10:30:27.000000Z",
 "vin": "VR7BAHPY8RE041358",
 "year": "2024"
 },
 "97": {
-"_reservado": true,
+"_reservado": false,
 "brand": "AC",
 "campa": "sin dato",
 "car_km": "35.843",
@@ -2157,12 +2157,12 @@
 "plate_date": "18/06/2024",
 "price_final": "19.700",
 "provenance": "Campo",
-"updated_at": "2026-11-10T15:00:29.000000Z",
+"updated_at": "2026-12-02T10:29:19.000000Z",
 "vin": "VR7ARHPY5RL031015",
 "year": "2024"
 },
 "98": {
-"_reservado": true,
+"_reservado": false,
 "brand": "AC",
 "campa": "sin dato",
 "car_km": "42.008",
@@ -2180,7 +2180,7 @@
 "plate_date": "17/05/2023",
 "price_final": "18.900",
 "provenance": "Campo",
-"updated_at": "2026-11-10T15:00:29.000000Z",
+"updated_at": "2026-12-02T10:29:09.000000Z",
 "vin": "VR7A4DGZSPL028148",
 "year": "2024"
 },
