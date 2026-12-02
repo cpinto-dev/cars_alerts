@@ -1426,7 +1426,7 @@
 "year": "2024"
 },
 "253": {
-"_reservado": false,
+"_reservado": true,
 "brand": "OV",
 "campa": "sin dato",
 "car_km": "18.338",
@@ -1444,7 +1444,7 @@
 "plate_date": "12/01/2026",
 "price_final": "13.650",
 "provenance": "5",
-"updated_at": "2026-12-02T11:04:12.000000Z",
+"updated_at": "2026-12-02T13:39:20.000000Z",
 "vin": "VXKUPHPV2T4028034",
 "year": "2024"
 },
@@ -1932,7 +1932,7 @@
 "year": "2024"
 },
 "275": {
-"_reservado": false,
+"_reservado": true,
 "brand": "AP",
 "campa": "sin dato",
 "car_km": "33.890",
@@ -1950,7 +1950,7 @@
 "plate_date": "11/03/2025",
 "price_final": "20.300",
 "provenance": "R0",
-"updated_at": "2026-12-02T11:04:12.000000Z",
+"updated_at": "2026-12-02T13:53:27.000000Z",
 "vin": "VR3FPHPY9SY524170",
 "year": "2025"
 },
