@@ -253,7 +253,7 @@
 "year": "2023"
 },
 "202": {
-"_reservado": false,
+"_reservado": true,
 "brand": "AC",
 "campa": "sin dato",
 "car_km": "29.250",
@@ -271,7 +271,7 @@
 "plate_date": "27/05/2025",
 "price_final": "17.600",
 "provenance": "Campo",
-"updated_at": "2026-12-02T11:04:12.000000Z",
+"updated_at": "2026-12-07T14:05:09.000000Z",
 "vin": "VR7BAHPYXSE045739",
 "year": "2024"
 },
