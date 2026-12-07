@@ -828,7 +828,7 @@
 "year": "2025"
 },
 "227": {
-"_reservado": false,
+"_reservado": true,
 "brand": "FT",
 "campa": "sin dato",
 "car_km": "17.514",
@@ -846,7 +846,7 @@
 "plate_date": "30/04/2025",
 "price_final": "18.900",
 "provenance": "Campo",
-"updated_at": "2026-12-02T11:04:12.000000Z",
+"updated_at": "2026-12-07T21:22:08.000000Z",
 "vin": "ZFA5FBBTXSJ060864",
 "year": "2025"
 },
