@@ -1357,7 +1357,7 @@
 "year": "2024"
 },
 "336": {
-"_reservado": false,
+"_reservado": true,
 "brand": "OV",
 "campa": "sin dato",
 "car_km": "20.279",
@@ -1375,7 +1375,7 @@
 "plate_date": "16/02/2024",
 "price_final": "14.500",
 "provenance": "5",
-"updated_at": "2026-12-11T07:32:00.000000Z",
+"updated_at": "2026-12-11T10:43:55.000000Z",
 "vin": "VXKFPHNSLR1005333",
 "year": "2024"
 },
