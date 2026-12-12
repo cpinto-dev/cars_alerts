@@ -2323,7 +2323,7 @@
 "year": "2024"
 },
 "378": {
-"_reservado": false,
+"_reservado": true,
 "brand": "JE",
 "campa": "sin dato",
 "car_km": "37.806",
@@ -2341,7 +2341,7 @@
 "plate_date": "15/03/2024",
 "price_final": "15.000",
 "provenance": "R16",
-"updated_at": "2026-12-11T07:32:00.000000Z",
+"updated_at": "2026-12-12T22:10:13.000000Z",
 "vin": "ZAC5JACLXRJK61805",
 "year": "2024"
 },
