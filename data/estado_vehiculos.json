@@ -2392,7 +2392,7 @@
 "year": "2024"
 },
 "381": {
-"_reservado": false,
+"_reservado": true,
 "brand": "OV",
 "campa": "sin dato",
 "car_km": "24.263",
@@ -2410,7 +2410,7 @@
 "plate_date": "09/07/2024",
 "price_final": "16.550",
 "provenance": "R19",
-"updated_at": "2026-12-11T07:32:00.000000Z",
+"updated_at": "2026-12-12T01:11:42.000000Z",
 "vin": "VXKUSHNSSPW087952",
 "year": "2024"
 },
