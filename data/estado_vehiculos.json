@@ -1127,7 +1127,7 @@
 "year": "2023"
 },
 "436": {
-"_reservado": false,
+"_reservado": true,
 "brand": "JE",
 "campa": "sin dato",
 "car_km": "32.203",
@@ -1145,7 +1145,7 @@
 "plate_date": "26/12/2023",
 "price_final": "16.100",
 "provenance": "5",
-"updated_at": "2026-12-15T09:02:51.000000Z",
+"updated_at": "2026-12-20T20:02:31.000000Z",
 "vin": "1C4NJCEA4PPP75070",
 "year": "2023"
 },
