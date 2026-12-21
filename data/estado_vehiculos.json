@@ -2392,7 +2392,7 @@
 "year": "2024"
 },
 "491": {
-"_reservado": false,
+"_reservado": true,
 "brand": "AP",
 "campa": "sin dato",
 "car_km": "29.816",
@@ -2410,7 +2410,7 @@
 "plate_date": "29/05/2024",
 "price_final": "14.400",
 "provenance": "R21",
-"updated_at": "2026-12-15T09:02:51.000000Z",
+"updated_at": "2026-12-21T11:07:14.000000Z",
 "vin": "VR3FPHNS4RY554931",
 "year": "2024"
 },
