@@ -2139,7 +2139,7 @@
 "year": "2025"
 },
 "480": {
-"_reservado": false,
+"_reservado": true,
 "brand": "AC",
 "campa": "sin dato",
 "car_km": "17.480",
@@ -2157,7 +2157,7 @@
 "plate_date": "27/02/2025",
 "price_final": "18.200",
 "provenance": "R10",
-"updated_at": "2026-12-15T09:02:51.000000Z",
+"updated_at": "2026-12-24T14:53:20.000000Z",
 "vin": "VR7BDHPY9SE019141",
 "year": "2025"
 },
