@@ -1633,7 +1633,7 @@
 "year": "2024"
 },
 "458": {
-"_reservado": false,
+"_reservado": true,
 "brand": "AP",
 "campa": "sin dato",
 "car_km": "22.384",
@@ -1651,7 +1651,7 @@
 "plate_date": "30/04/2024",
 "price_final": "14.850",
 "provenance": "5",
-"updated_at": "2026-12-15T09:02:51.000000Z",
+"updated_at": "2026-12-28T09:57:52.000000Z",
 "vin": "VR3FRHNS8RY544638",
 "year": "2024"
 },
@@ -2461,7 +2461,7 @@
 "year": "2024"
 },
 "494": {
-"_reservado": false,
+"_reservado": true,
 "brand": "AP",
 "campa": "sin dato",
 "car_km": "21.293",
@@ -2479,7 +2479,7 @@
 "plate_date": "26/06/2024",
 "price_final": "14.750",
 "provenance": "R24",
-"updated_at": "2026-12-15T09:02:51.000000Z",
+"updated_at": "2026-12-28T09:35:04.000000Z",
 "vin": "VR3FPHNSXRY554951",
 "year": "2024"
 }
